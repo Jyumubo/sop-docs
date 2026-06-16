@@ -1,0 +1,40 @@
+site_name: VATJPN Standard Operating Procedures
+site_url: https://jyumubo.github.io/sop-docs/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.expand
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - SOPs:
+    - HR:
+      - Onboarding: sops/hr/onboarding.md
+    - IT:
+      - Software Setup: sops/it/software-setup.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - attr_list
+  - def_list
+  - tables
