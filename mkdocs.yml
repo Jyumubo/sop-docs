@@ -1,4 +1,4 @@
-site_name: VATJPN Standard Operating Procedures
+site_name: Standard Operation Procedures
 site_url: https://jyumubo.github.io/sop-docs/
 
 theme:
@@ -22,11 +22,21 @@ theme:
 
 nav:
   - Home: index.md
-  - SOPs:
-    - HR:
-      - Onboarding: sops/hr/onboarding.md
-    - IT:
-      - Software Setup: sops/it/software-setup.md
+  - Enroute:
+      - Home: enroute/index.md
+      - Fukuoka ACC: enroute/rjdg/index.md
+      - Tokyo ACC:
+        - TG North: enroute/rjtg/north.md
+        - TG East: enroute/rjtg/east.md
+        - TG West: enroute/rjtg/west.md
+      - Kobe ACC: 
+        - BG East: enroute/rjbg/east.md
+        - BG West: enroute/rjbg/west.md
+        - BG South: enroute/rjbg/south.md
+  - Terminal: terminal/index.md
+  - Aerodrome: aerodrome/index.md
+  - Others: 
+      - Clearance Cheat Sheet: others/clearance.md
 
 markdown_extensions:
   - admonition
@@ -38,3 +48,5 @@ markdown_extensions:
   - attr_list
   - def_list
   - tables
+  - toc:
+      permalink: true
